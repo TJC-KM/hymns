@@ -226,9 +226,10 @@
   body.desktop #rows{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));column-gap:40px}
   body.desktop .dhead{margin:12px 0 22px}
   body.desktop .dno{font-size:24px}
-  /* 歌詞像詩歌本分欄：節、副歌由上往下排，排滿換下一欄，一首歌盡量一個畫面看完 */
-  body.desktop .verses{column-width:520px;column-gap:56px;max-width:none}
-  body.desktop .verse,body.desktop .chorus{break-inside:avoid}
+  /* 歌詞兩節並排：第 1、2 節一列，看完往下捲到第 3、4 節（螢幕是寬的，左右一起看） */
+  body.desktop .verses{display:grid;grid-template-columns:1fr 1fr;column-gap:56px;max-width:none;align-items:start}
+  body.desktop .vgrp{min-width:0}
+  body.desktop .vgrp:only-child{grid-column:1 / -1}   /* 只有一節的詩歌不要擠在左半邊 */
   body.desktop .verse{margin-bottom:20px;min-width:0;justify-content:center}
   body.desktop .chorus{max-width:none;margin-bottom:20px}
   body.desktop .player{margin-top:34px}
@@ -524,9 +525,9 @@ function renderDetail(no){
 
   const chorus = (h.lyrics_chorus||'').trim()
     ? `<div class="chorus"><div class="lbl">副歌</div><p>${lines(h.lyrics_chorus)}</p></div>` : '';
-  /* 有副歌時，每一節後面都接一次副歌：節→副歌→節→副歌…（電腦版照這個順序分欄） */
+  /* 有副歌時，每一節後面都接一次副歌；一節加它的副歌是一組（電腦版兩組並排：1、2 一列，3、4 一列） */
   const verses = (h.lyrics||[]).map((v,i) =>
-    `<div class="verse"><span class="vn">${i+1}</span><p class="vt">${lines(v.text)}</p></div>` + chorus).join('');
+    `<div class="vgrp"><div class="verse"><span class="vn">${i+1}</span><p class="vt">${lines(v.text)}</p></div>${chorus}</div>`).join('');
 
   /* 播放器順序：四部合唱(6) → 自訂(id≥90) → 人聲(4) → 其餘依 id 升冪。
      第一個即預設播放的版本。同層級之間仍依 id 排序。 */
