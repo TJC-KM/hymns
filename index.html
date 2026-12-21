@@ -303,6 +303,7 @@ async function boot(){
     BY_NO = new Map(HYMNS.map(h => [String(h.no), h]));
     await applyPins();
     await applyOverrides();
+    fixTypos();
     try{ const r = await fetch('data/tune-status.json', {cache:'no-cache'}); if(r.ok) TUNE = await r.json(); }
     catch(e){ console.warn('tune-status.json 讀取失敗', e); }
     route();
@@ -332,6 +333,28 @@ async function applyPins(){
     HYMNS[i] = h;
     BY_NO.set(String(no), h);
     PINNED.set(String(no), h.name);
+  }
+}
+
+/* ---------- 錯字對照表 ----------
+   總會資料裡打錯的字，顯示前一律換掉（詩名、歌詞、副歌、背景介紹），鎖定的舊版也算。
+   不用整首蓋掉歌詞，總會之後改這些詩照樣跟得上；總會自己修好了也沒影響。 */
+const TYPO_FIX = [
+  ['衪', '祂'],   // 衣字旁的「衪」，應該是示字旁的「祂」
+  ['趐', '翅'],   // 恩翅
+  ['豊', '豐'],   // 日文字形
+];
+function fixTypos(){
+  const fix = s => {
+    if(!s) return s;
+    for(const [bad, good] of TYPO_FIX) s = s.split(bad).join(good);
+    return s;
+  };
+  for(const h of HYMNS){
+    h.name = fix(h.name);
+    h.lyrics_chorus = fix(h.lyrics_chorus);
+    h.history = fix(h.history);
+    for(const l of (h.lyrics || [])) l.text = fix(l.text);
   }
 }
 
