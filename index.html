@@ -336,7 +336,7 @@ async function applyPins(){
 }
 
 /* ---------- manual overrides (data/overrides.json) ----------
-   每月同步只覆寫 data/hymns.json，這裡的手動修改永遠保留。
+   自動同步只覆寫 data/hymns.json，這裡的手動修改永遠保留。
    格式:{ "<no>": { "lyrics": [...] 整欄取代, "audio_files+": [...] 附加 } }
    底線開頭的 key(如 _readme)一律忽略。 */
 async function applyOverrides(){
@@ -615,7 +615,7 @@ async function renderChanges(){
       <summary><b>${esc(e.date)}</b>　新增 ${e.added}　·　異動 ${e.changed}　·　移除 ${e.removed}</summary>
       <div class="chgbody">載入中…</div>
     </details>`).join('')
-    : '<p class="empty">目前尚無更新紀錄。<br>資料每月 1 日自動同步，官方有變動時會記錄在這裡。</p>';
+    : '<p class="empty">目前尚無更新紀錄。<br>資料每週一自動同步，官方有變動時會記錄在這裡。</p>';
   app.innerHTML = `<section class="changes"><h1 class="ctitle">最近更新</h1>${metaLine}${rows}</section>`;
   app.querySelectorAll('.chg').forEach(d => d.addEventListener('toggle', async () => {
     if(!d.open || d.dataset.loaded) return;

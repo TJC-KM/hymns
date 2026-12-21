@@ -22,8 +22,8 @@
 | 目標 | 做法 | 為什麼 |
 |------|------|--------|
 | **零維運成本** | 純靜態 HTML，部署於 GitHub Pages | 不需要伺服器、資料庫或月費，交接時不會因為沒人續費而消失 |
-| **資料不落後** | 每月自動從官方 API 同步一次 | 官方新增或修正詩歌時會自動跟上，且變更有紀錄可查 |
-| **不打擾官方伺服器** | 資料同步進本 repo，網站讀自己的檔案 | 一個月一個請求；也避開瀏覽器直接呼叫官方 API 的跨網域限制 |
+| **資料不落後** | 每週自動從官方 API 同步一次 | 官方新增或修正詩歌時，最多一週就會跟上，且變更有紀錄可查 |
+| **不打擾官方伺服器** | 資料同步進本 repo，網站讀自己的檔案 | 一週一個請求；也避開瀏覽器直接呼叫官方 API 的跨網域限制 |
 | **手動修正不會被蓋掉** | 手動內容集中在 `data/overrides.json`，同步永不觸碰 | 重新斷行的歌詞、替換的音檔可以長期保留 |
 | **曲調問題可追蹤** | 曲調註記系統（標準版／有間奏／特別版） | 部分官方人聲音檔與信徒熟悉的唱法不同，需要標示提醒 |
 | **聚會現場好用** | 電腦模式大字、兩節並排、播放速度調整 | 投影或帶領練唱時看得清楚、跟得上 |
@@ -131,7 +131,7 @@
 ```mermaid
 flowchart TD
     API["官方 API<br/>sacredmusic.tjc.org.tw"]
-    WF["GitHub Actions<br/>每月 2 號 04:00（台灣）"]
+    WF["GitHub Actions<br/>每週一 04:17（台灣）"]
     HJ["data/hymns.json<br/>官方資料（會被覆寫）"]
     PN["data/pinned.json<br/>鎖定舊版（整首）"]
     OV["data/overrides.json<br/>手動修正（永久保留）"]
@@ -141,7 +141,7 @@ flowchart TD
     BTN["註記按鈕"]
     CF["Cloudflare Worker<br/>持有 GitHub Token"]
 
-    API -->|每月抓取一次| WF
+    API -->|每週抓取一次| WF
     WF -->|有變動才 commit| HJ
     WF -->|產生變更紀錄| CHG["data/changes/<br/>CHANGELOG.md"]
     HJ --> WEB
@@ -165,7 +165,7 @@ flowchart TD
    - 欄位名稱**加 `+`** → **附加**在官方清單後（例：`audio_files+` 加入自製錄音）
 4. 讀 `data/tune-status.json` 決定各首的曲調註記
 
-因為這些都是在**瀏覽器端**合併，同步腳本完全不需要知道 pinned／overrides 的存在，官方資料照常每月更新，互不干擾。
+因為這些都是在**瀏覽器端**合併，同步腳本完全不需要知道 pinned／overrides 的存在，官方資料照常每週更新，互不干擾。
 
 ### 曲調註記的判定順序
 
@@ -189,7 +189,9 @@ Token 只存在 Cloudflare，前端完全接觸不到。
 
 ### 自動同步機制
 
-- 每月 **2 號**台灣時間 04:00 執行（`.github/workflows/sync-hymns.yml` 寫的是 UTC 每月 1 號 20:00，換算成台灣已是隔天），也可在 Actions 分頁手動觸發
+- **每週一**台灣時間 04:17 執行（`.github/workflows/sync-hymns.yml` 寫的是 UTC 週日 20:17，換算成台灣已是週一），也可在 Actions 分頁手動觸發
+- GitHub 忙的時候排程會往後延，以前常晚 1～4 小時，2026-12-02 那次晚了 20 小時。所以時間避開整點（整點的排程最擠），也排在週一，就算晚一天也還離聚會很遠
+- 2026-12-21 以前是每月 2 號跑一次：總會月初改的東西要等快一個月才進來，所以改成每週
 - `scripts/sync.mjs` 抓取官方列表端點一次取得全部 474 首，依 `id` 排序後覆寫 `data/hymns.json`
 - 與上一版逐欄比對，產生 `data/changes/{日期}.json`、`data/changes/index.json` 與 `CHANGELOG.md`。會記下的變更（`diffHymn()`）：
 
@@ -206,7 +208,7 @@ Token 只存在 Cloudflare，前端完全接觸不到。
 
   2026-11-11（含）以前的紀錄是舊寫法：簡譜、五線譜合寫成「樂譜變更」，背景介紹、作詞作曲、分類、更換音檔都沒有記（例如 2026-11-01 那次漏了第 62 首換音檔，第 159 首只寫 `updated_at`）
 - 官方資料**有變動才產生變更紀錄**（`data/changes/`、`CHANGELOG.md`）；API 回傳空資料時中止，不會用空資料覆蓋
-- 但 `data/meta.json` 的同步時間每次都會更新，所以**每次執行都會留下一筆 commit**（例如 `sync +0 ~0 -0`）。這也讓 repo 每月都有活動，排程不會被 GitHub 判定閒置
+- 但 `data/meta.json` 的同步時間每次都會更新，所以**每次執行都會留下一筆 commit**（例如 `sync +0 ~0 -0`）。這也讓 repo 每週都有活動，排程不會被 GitHub 判定閒置
 
 ### 效能監控的原理
 
@@ -338,7 +340,7 @@ Token 只存在 Cloudflare，前端完全接觸不到。
 
 GitHub → Actions → `sync-hymns` → Run workflow。若 push 失敗，檢查 Settings → Actions → General → Workflow permissions 是否為 **Read and write**。
 
-> GitHub 會停用閒置超過 60 天的排程。正常情況下每月同步本身就會留一筆 commit，不會碰到；**同步連續失敗兩個月以上**才可能被停用，需到 Actions 頁面重新啟用。
+> GitHub 會停用閒置超過 60 天的排程。正常情況下每週同步本身就會留一筆 commit，不會碰到；**同步連續失敗 8 週以上**才可能被停用，需到 Actions 頁面重新啟用。
 
 #### 7. 調整自製音檔的音量
 

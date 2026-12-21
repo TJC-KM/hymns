@@ -3,7 +3,7 @@ name: sync-hymns
 
 on:
   schedule:
-    - cron: '0 20 1 * *'    # 每月 1 號 UTC 20:00 = 台灣時間 04:00。改週更用 '0 20 * * 0'(每週日)
+    - cron: '17 20 * * 0'   # 每週日 UTC 20:17 = 台灣時間週一 04:17。避開整點:GitHub 整點的排程最擠、最容易延後
   workflow_dispatch:         # 手動觸發鈕(Actions 分頁按 Run workflow)
 
 permissions:
