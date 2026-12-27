@@ -1291,6 +1291,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1150,
+        "song_id": 11,
+        "file": "uploads/hymn/audio/35c71450e0c726cb4b6950fa94ac17cd.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-23T08:51:19.000000Z",
+        "updated_at": "2026-12-23T08:51:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/35c71450e0c726cb4b6950fa94ac17cd.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1151,
+        "song_id": 11,
+        "file": "uploads/hymn/audio/6cd3ef54825a8fa22c5bdaab371322b4.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-23T08:51:19.000000Z",
+        "updated_at": "2026-12-23T08:51:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6cd3ef54825a8fa22c5bdaab371322b4.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1152,
+        "song_id": 11,
+        "file": "uploads/hymn/audio/6cd49def84e6ef8843a0331b10ae401a.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-23T08:51:19.000000Z",
+        "updated_at": "2026-12-23T08:51:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6cd49def84e6ef8843a0331b10ae401a.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1153,
+        "song_id": 11,
+        "file": "uploads/hymn/audio/97985ac1626a1500aa8c89153338ca23.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-23T08:51:19.000000Z",
+        "updated_at": "2026-12-23T08:51:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/97985ac1626a1500aa8c89153338ca23.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1154,
+        "song_id": 11,
+        "file": "uploads/hymn/audio/bd746742d8f153d4f732ff669006ae82.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-23T08:51:20.000000Z",
+        "updated_at": "2026-12-23T08:51:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/bd746742d8f153d4f732ff669006ae82.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -1396,6 +1466,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1155,
+        "song_id": 12,
+        "file": "uploads/hymn/audio/f3a5eb2ae3134fe3bef22c97ab8d8d55.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-23T08:53:13.000000Z",
+        "updated_at": "2026-12-23T08:53:13.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f3a5eb2ae3134fe3bef22c97ab8d8d55.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1156,
+        "song_id": 12,
+        "file": "uploads/hymn/audio/91198aa4aae633b2c1cb2784270ece71.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-23T08:53:13.000000Z",
+        "updated_at": "2026-12-23T08:53:13.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/91198aa4aae633b2c1cb2784270ece71.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1157,
+        "song_id": 12,
+        "file": "uploads/hymn/audio/4b0c6f9896e45789ba1be97c12bb341d.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-23T08:53:13.000000Z",
+        "updated_at": "2026-12-23T08:53:13.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/4b0c6f9896e45789ba1be97c12bb341d.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1158,
+        "song_id": 12,
+        "file": "uploads/hymn/audio/556bfcf22053066ee5f83fd83c7f7811.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-23T08:53:13.000000Z",
+        "updated_at": "2026-12-23T08:53:13.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/556bfcf22053066ee5f83fd83c7f7811.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1159,
+        "song_id": 12,
+        "file": "uploads/hymn/audio/2e236e3c21eef4c957e4cd9f779e74d9.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-23T08:53:13.000000Z",
+        "updated_at": "2026-12-23T08:53:13.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/2e236e3c21eef4c957e4cd9f779e74d9.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -1826,6 +1966,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1160,
+        "song_id": 16,
+        "file": "uploads/hymn/audio/dd7f365737489c330b3e843fc2910fca.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-23T08:55:30.000000Z",
+        "updated_at": "2026-12-23T08:55:30.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/dd7f365737489c330b3e843fc2910fca.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1161,
+        "song_id": 16,
+        "file": "uploads/hymn/audio/0330bbb7024e4fb20ee5a05c64ec4f32.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-23T08:55:30.000000Z",
+        "updated_at": "2026-12-23T08:55:30.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0330bbb7024e4fb20ee5a05c64ec4f32.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1162,
+        "song_id": 16,
+        "file": "uploads/hymn/audio/c6ce52e5516608ccc9bd0f93dee40f14.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-23T08:55:30.000000Z",
+        "updated_at": "2026-12-23T08:55:30.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c6ce52e5516608ccc9bd0f93dee40f14.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1163,
+        "song_id": 16,
+        "file": "uploads/hymn/audio/0afd88d38c2e2dc0daded80e6d9b0fa1.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-23T08:55:30.000000Z",
+        "updated_at": "2026-12-23T08:55:30.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0afd88d38c2e2dc0daded80e6d9b0fa1.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1164,
+        "song_id": 16,
+        "file": "uploads/hymn/audio/a61b9827969d4b0e70b0b1fea0e4cfc3.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-23T08:55:30.000000Z",
+        "updated_at": "2026-12-23T08:55:30.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/a61b9827969d4b0e70b0b1fea0e4cfc3.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -1928,6 +2138,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1165,
+        "song_id": 17,
+        "file": "uploads/hymn/audio/0ef03e7c9351725ecb4b496d392099e6.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-23T08:58:49.000000Z",
+        "updated_at": "2026-12-23T08:58:49.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0ef03e7c9351725ecb4b496d392099e6.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1166,
+        "song_id": 17,
+        "file": "uploads/hymn/audio/8bb21cea49bbaabd5151c6371cd79588.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-23T08:58:49.000000Z",
+        "updated_at": "2026-12-23T08:58:49.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/8bb21cea49bbaabd5151c6371cd79588.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1167,
+        "song_id": 17,
+        "file": "uploads/hymn/audio/a34e7959e382336b361b2fc476694cae.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-23T08:58:49.000000Z",
+        "updated_at": "2026-12-23T08:58:49.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/a34e7959e382336b361b2fc476694cae.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1168,
+        "song_id": 17,
+        "file": "uploads/hymn/audio/67da002c865a8c88ba98f4aeafcc7623.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-23T08:58:49.000000Z",
+        "updated_at": "2026-12-23T08:58:49.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/67da002c865a8c88ba98f4aeafcc7623.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1169,
+        "song_id": 17,
+        "file": "uploads/hymn/audio/330f8609611a497ed3caab7857d09eb5.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-23T08:58:49.000000Z",
+        "updated_at": "2026-12-23T08:58:49.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/330f8609611a497ed3caab7857d09eb5.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -2154,6 +2434,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1170,
+        "song_id": 19,
+        "file": "uploads/hymn/audio/58ee4670357129242c223c8774b4dc81.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-23T09:01:07.000000Z",
+        "updated_at": "2026-12-23T09:01:07.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/58ee4670357129242c223c8774b4dc81.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1171,
+        "song_id": 19,
+        "file": "uploads/hymn/audio/aa24a8b45edfc7d011dd06eb9ef01423.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-23T09:01:07.000000Z",
+        "updated_at": "2026-12-23T09:01:07.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/aa24a8b45edfc7d011dd06eb9ef01423.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1172,
+        "song_id": 19,
+        "file": "uploads/hymn/audio/aaa7f214c2522b02bec310bfa9c2f4a6.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-23T09:01:07.000000Z",
+        "updated_at": "2026-12-23T09:01:07.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/aaa7f214c2522b02bec310bfa9c2f4a6.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1173,
+        "song_id": 19,
+        "file": "uploads/hymn/audio/0c52652387385cfca8b124561d5ee0e8.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-23T09:01:07.000000Z",
+        "updated_at": "2026-12-23T09:01:07.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0c52652387385cfca8b124561d5ee0e8.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1174,
+        "song_id": 19,
+        "file": "uploads/hymn/audio/7f960b4c84507d7ef1c17969a81cc623.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-23T09:01:07.000000Z",
+        "updated_at": "2026-12-23T09:01:07.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/7f960b4c84507d7ef1c17969a81cc623.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -11078,6 +11428,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1195,
+        "song_id": 102,
+        "file": "uploads/hymn/audio/c286bdccd95cfa3e323fe00b73f489e1.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:02:05.000000Z",
+        "updated_at": "2026-12-24T02:02:05.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c286bdccd95cfa3e323fe00b73f489e1.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1196,
+        "song_id": 102,
+        "file": "uploads/hymn/audio/c10ccc70d8566f263722cae9ca4f009d.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:02:05.000000Z",
+        "updated_at": "2026-12-24T02:02:05.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c10ccc70d8566f263722cae9ca4f009d.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1197,
+        "song_id": 102,
+        "file": "uploads/hymn/audio/431b6575a44494f0f6c9498818aaefa1.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:02:05.000000Z",
+        "updated_at": "2026-12-24T02:02:05.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/431b6575a44494f0f6c9498818aaefa1.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1198,
+        "song_id": 102,
+        "file": "uploads/hymn/audio/beca969f271caf769b923d00b89d849c.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:02:05.000000Z",
+        "updated_at": "2026-12-24T02:02:05.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/beca969f271caf769b923d00b89d849c.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1199,
+        "song_id": 102,
+        "file": "uploads/hymn/audio/5563cb813c9ab4ac441621983edd9ea9.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:02:05.000000Z",
+        "updated_at": "2026-12-24T02:02:05.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/5563cb813c9ab4ac441621983edd9ea9.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -11183,6 +11603,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1175,
+        "song_id": 103,
+        "file": "uploads/hymn/audio/0096774ffbe351c1d148c558a2c44036.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T01:33:06.000000Z",
+        "updated_at": "2026-12-24T01:33:06.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0096774ffbe351c1d148c558a2c44036.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1176,
+        "song_id": 103,
+        "file": "uploads/hymn/audio/163e7ce8bdf551813a2afc6d4cf13d9a.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T01:33:06.000000Z",
+        "updated_at": "2026-12-24T01:33:06.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/163e7ce8bdf551813a2afc6d4cf13d9a.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1177,
+        "song_id": 103,
+        "file": "uploads/hymn/audio/1e95ab56446f8cfbb4386d760f28cb7e.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T01:33:06.000000Z",
+        "updated_at": "2026-12-24T01:33:06.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/1e95ab56446f8cfbb4386d760f28cb7e.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1178,
+        "song_id": 103,
+        "file": "uploads/hymn/audio/9df793e8d792ec373291921fcbfc0da5.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T01:33:06.000000Z",
+        "updated_at": "2026-12-24T01:33:06.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/9df793e8d792ec373291921fcbfc0da5.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1179,
+        "song_id": 103,
+        "file": "uploads/hymn/audio/984606dd3c220caeb0d8e3e6f8eeb22e.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T01:33:06.000000Z",
+        "updated_at": "2026-12-24T01:33:06.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/984606dd3c220caeb0d8e3e6f8eeb22e.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -11380,6 +11870,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1180,
+        "song_id": 105,
+        "file": "uploads/hymn/audio/ea0097bf15ee8fcca47df44843da7526.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T01:38:45.000000Z",
+        "updated_at": "2026-12-24T01:38:45.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/ea0097bf15ee8fcca47df44843da7526.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1181,
+        "song_id": 105,
+        "file": "uploads/hymn/audio/4b218485401fca9a8f0637ea75ba0661.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T01:38:45.000000Z",
+        "updated_at": "2026-12-24T01:38:45.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/4b218485401fca9a8f0637ea75ba0661.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1182,
+        "song_id": 105,
+        "file": "uploads/hymn/audio/0aaf2b3118b44741fa0486ea2fad8521.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T01:38:45.000000Z",
+        "updated_at": "2026-12-24T01:38:45.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0aaf2b3118b44741fa0486ea2fad8521.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1183,
+        "song_id": 105,
+        "file": "uploads/hymn/audio/7059eb1c40bdebcdb759bb660c1b0281.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T01:38:45.000000Z",
+        "updated_at": "2026-12-24T01:38:45.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/7059eb1c40bdebcdb759bb660c1b0281.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1184,
+        "song_id": 105,
+        "file": "uploads/hymn/audio/c20cce8f4f495962ff2956989799d3c1.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T01:38:45.000000Z",
+        "updated_at": "2026-12-24T01:38:45.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c20cce8f4f495962ff2956989799d3c1.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -11582,6 +12142,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1185,
+        "song_id": 107,
+        "file": "uploads/hymn/audio/d3f1cc8761e00ead1dab956ece730736.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T01:41:17.000000Z",
+        "updated_at": "2026-12-24T01:41:17.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/d3f1cc8761e00ead1dab956ece730736.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1186,
+        "song_id": 107,
+        "file": "uploads/hymn/audio/fc00dd6e306b6ca27fbd03e39fcc262b.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T01:41:17.000000Z",
+        "updated_at": "2026-12-24T01:41:17.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/fc00dd6e306b6ca27fbd03e39fcc262b.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1187,
+        "song_id": 107,
+        "file": "uploads/hymn/audio/0a9d493e313382c567ae46f72fd44923.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T01:41:17.000000Z",
+        "updated_at": "2026-12-24T01:41:17.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0a9d493e313382c567ae46f72fd44923.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1188,
+        "song_id": 107,
+        "file": "uploads/hymn/audio/287e35c69d70d34ed3dabf136189df69.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T01:41:17.000000Z",
+        "updated_at": "2026-12-24T01:41:17.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/287e35c69d70d34ed3dabf136189df69.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1189,
+        "song_id": 107,
+        "file": "uploads/hymn/audio/69af25f721820c611927c2204a4412db.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T01:41:17.000000Z",
+        "updated_at": "2026-12-24T01:41:17.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/69af25f721820c611927c2204a4412db.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -11780,6 +12410,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1200,
+        "song_id": 109,
+        "file": "uploads/hymn/audio/8629a2cd237652ba0f1f7ee21a17c9b5.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:05:00.000000Z",
+        "updated_at": "2026-12-24T02:05:00.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/8629a2cd237652ba0f1f7ee21a17c9b5.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1201,
+        "song_id": 109,
+        "file": "uploads/hymn/audio/38481ac2cadad224ed0a0c442292f7b9.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:05:00.000000Z",
+        "updated_at": "2026-12-24T02:05:00.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/38481ac2cadad224ed0a0c442292f7b9.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1202,
+        "song_id": 109,
+        "file": "uploads/hymn/audio/94abe6f0c3f89e08948b34b007d2e259.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:05:00.000000Z",
+        "updated_at": "2026-12-24T02:05:00.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/94abe6f0c3f89e08948b34b007d2e259.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1203,
+        "song_id": 109,
+        "file": "uploads/hymn/audio/ff3107fc53d857057dc319af3a03d67a.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:05:00.000000Z",
+        "updated_at": "2026-12-24T02:05:00.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/ff3107fc53d857057dc319af3a03d67a.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1204,
+        "song_id": 109,
+        "file": "uploads/hymn/audio/4f0a8a51fc566842f21325283719c61b.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:05:00.000000Z",
+        "updated_at": "2026-12-24T02:05:00.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/4f0a8a51fc566842f21325283719c61b.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -11996,6 +12696,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1205,
+        "song_id": 111,
+        "file": "uploads/hymn/audio/6be3f35a7036d2ccb866a722707f7dba.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:06:35.000000Z",
+        "updated_at": "2026-12-24T02:06:35.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6be3f35a7036d2ccb866a722707f7dba.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1206,
+        "song_id": 111,
+        "file": "uploads/hymn/audio/a01ba470f0dabe08518c1d9d8d73f121.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:06:35.000000Z",
+        "updated_at": "2026-12-24T02:06:35.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/a01ba470f0dabe08518c1d9d8d73f121.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1207,
+        "song_id": 111,
+        "file": "uploads/hymn/audio/1b6706ae1220d238729a4107aa843971.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:06:35.000000Z",
+        "updated_at": "2026-12-24T02:06:35.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/1b6706ae1220d238729a4107aa843971.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1208,
+        "song_id": 111,
+        "file": "uploads/hymn/audio/8dd6e2ac644cc43fd737313fd48c1c0f.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:06:35.000000Z",
+        "updated_at": "2026-12-24T02:06:35.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/8dd6e2ac644cc43fd737313fd48c1c0f.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1209,
+        "song_id": 111,
+        "file": "uploads/hymn/audio/8afdfc23c59e6c6e4b7f82fbfd6daabf.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:06:35.000000Z",
+        "updated_at": "2026-12-24T02:06:35.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/8afdfc23c59e6c6e4b7f82fbfd6daabf.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -12202,6 +12972,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1190,
+        "song_id": 113,
+        "file": "uploads/hymn/audio/27abb4b03df3427c7349039f1cf6db97.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T01:43:03.000000Z",
+        "updated_at": "2026-12-24T01:43:03.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/27abb4b03df3427c7349039f1cf6db97.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1191,
+        "song_id": 113,
+        "file": "uploads/hymn/audio/bb2acec9de2ab9b07cb0959a4eff40ba.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T01:43:03.000000Z",
+        "updated_at": "2026-12-24T01:43:03.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/bb2acec9de2ab9b07cb0959a4eff40ba.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1192,
+        "song_id": 113,
+        "file": "uploads/hymn/audio/86835725fd95f518475d448e4b98e992.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T01:43:03.000000Z",
+        "updated_at": "2026-12-24T01:43:03.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/86835725fd95f518475d448e4b98e992.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1193,
+        "song_id": 113,
+        "file": "uploads/hymn/audio/9affc44fd7a228fd1f8c08b5d31cc95c.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T01:43:03.000000Z",
+        "updated_at": "2026-12-24T01:43:03.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/9affc44fd7a228fd1f8c08b5d31cc95c.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1194,
+        "song_id": 113,
+        "file": "uploads/hymn/audio/4a933806bba483ea347c331f6874dd32.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T01:43:03.000000Z",
+        "updated_at": "2026-12-24T01:43:03.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/4a933806bba483ea347c331f6874dd32.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -16185,6 +17025,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1215,
+        "song_id": 151,
+        "file": "uploads/hymn/audio/bc8dc71f82e1dc96be22e5e3af73dbc8.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:38:04.000000Z",
+        "updated_at": "2026-12-24T02:38:04.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/bc8dc71f82e1dc96be22e5e3af73dbc8.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1216,
+        "song_id": 151,
+        "file": "uploads/hymn/audio/dc1bc037564817a70d80446cf28e558d.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:38:04.000000Z",
+        "updated_at": "2026-12-24T02:38:04.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/dc1bc037564817a70d80446cf28e558d.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1217,
+        "song_id": 151,
+        "file": "uploads/hymn/audio/e81439ac7e884ccc00926e84a2faf568.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:38:04.000000Z",
+        "updated_at": "2026-12-24T02:38:04.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/e81439ac7e884ccc00926e84a2faf568.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1218,
+        "song_id": 151,
+        "file": "uploads/hymn/audio/8ecba30ae5c44fc0ec00b65798816d80.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:38:04.000000Z",
+        "updated_at": "2026-12-24T02:38:04.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/8ecba30ae5c44fc0ec00b65798816d80.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1219,
+        "song_id": 151,
+        "file": "uploads/hymn/audio/ef1193940e2c9d74f0b7e944902924ba.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:38:04.000000Z",
+        "updated_at": "2026-12-24T02:38:04.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/ef1193940e2c9d74f0b7e944902924ba.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -16287,6 +17197,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1210,
+        "song_id": 152,
+        "file": "uploads/hymn/audio/3ceb8a307cc127a12b66fccd27db14e3.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:08:54.000000Z",
+        "updated_at": "2026-12-24T02:08:54.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/3ceb8a307cc127a12b66fccd27db14e3.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1211,
+        "song_id": 152,
+        "file": "uploads/hymn/audio/c8a01bb654c179138a2574c1bb0b5183.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:08:54.000000Z",
+        "updated_at": "2026-12-24T02:08:54.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c8a01bb654c179138a2574c1bb0b5183.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1212,
+        "song_id": 152,
+        "file": "uploads/hymn/audio/975a3948bcc63225e86e57132c3e3337.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:08:54.000000Z",
+        "updated_at": "2026-12-24T02:08:54.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/975a3948bcc63225e86e57132c3e3337.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1213,
+        "song_id": 152,
+        "file": "uploads/hymn/audio/0c27c215ce07cf12c3f87dcf2981e2f7.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:08:54.000000Z",
+        "updated_at": "2026-12-24T02:08:54.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0c27c215ce07cf12c3f87dcf2981e2f7.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1214,
+        "song_id": 152,
+        "file": "uploads/hymn/audio/b72be3a9617886f9430a89f47c41d588.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:08:54.000000Z",
+        "updated_at": "2026-12-24T02:08:54.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/b72be3a9617886f9430a89f47c41d588.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -16503,6 +17483,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1220,
+        "song_id": 154,
+        "file": "uploads/hymn/audio/546cacc987bb7612f3a6ae39816112a8.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:42:55.000000Z",
+        "updated_at": "2026-12-24T02:42:55.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/546cacc987bb7612f3a6ae39816112a8.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1221,
+        "song_id": 154,
+        "file": "uploads/hymn/audio/007cf4a18dc56c3789c110bf98784ea9.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:42:55.000000Z",
+        "updated_at": "2026-12-24T02:42:55.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/007cf4a18dc56c3789c110bf98784ea9.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1222,
+        "song_id": 154,
+        "file": "uploads/hymn/audio/492b2bfc24a7824b57cf8401f9e04580.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:42:55.000000Z",
+        "updated_at": "2026-12-24T02:42:55.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/492b2bfc24a7824b57cf8401f9e04580.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1223,
+        "song_id": 154,
+        "file": "uploads/hymn/audio/3eb3d4e1ea15fd9dbe00fd85961e8f35.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:42:55.000000Z",
+        "updated_at": "2026-12-24T02:42:55.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/3eb3d4e1ea15fd9dbe00fd85961e8f35.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1224,
+        "song_id": 154,
+        "file": "uploads/hymn/audio/e0659852c41e86125688a9cbbcece381.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:42:55.000000Z",
+        "updated_at": "2026-12-24T02:42:55.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/e0659852c41e86125688a9cbbcece381.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -16605,6 +17655,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1225,
+        "song_id": 155,
+        "file": "uploads/hymn/audio/cbda49e970138bb4ff2aa64cf5df7c81.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:44:10.000000Z",
+        "updated_at": "2026-12-24T02:44:10.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/cbda49e970138bb4ff2aa64cf5df7c81.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1226,
+        "song_id": 155,
+        "file": "uploads/hymn/audio/f90d00e9053cc0baa05c9eee4226808d.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:44:10.000000Z",
+        "updated_at": "2026-12-24T02:44:10.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f90d00e9053cc0baa05c9eee4226808d.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1227,
+        "song_id": 155,
+        "file": "uploads/hymn/audio/e80ba2a465c0857d92e0fa833685bbd9.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:44:10.000000Z",
+        "updated_at": "2026-12-24T02:44:10.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/e80ba2a465c0857d92e0fa833685bbd9.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1228,
+        "song_id": 155,
+        "file": "uploads/hymn/audio/226c9cb6f401cce2724f1be2a67de98a.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:44:10.000000Z",
+        "updated_at": "2026-12-24T02:44:10.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/226c9cb6f401cce2724f1be2a67de98a.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1229,
+        "song_id": 155,
+        "file": "uploads/hymn/audio/fdcabd89960ad5f1f2a9e66e0a9e33ff.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:44:10.000000Z",
+        "updated_at": "2026-12-24T02:44:10.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/fdcabd89960ad5f1f2a9e66e0a9e33ff.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -16712,6 +17832,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1230,
+        "song_id": 156,
+        "file": "uploads/hymn/audio/f9950ee0a803ef820bfad5b3b181e776.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:46:14.000000Z",
+        "updated_at": "2026-12-24T02:46:14.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f9950ee0a803ef820bfad5b3b181e776.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1231,
+        "song_id": 156,
+        "file": "uploads/hymn/audio/1f4d75876a47ab82befe266a1fb16c08.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:46:14.000000Z",
+        "updated_at": "2026-12-24T02:46:14.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/1f4d75876a47ab82befe266a1fb16c08.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1232,
+        "song_id": 156,
+        "file": "uploads/hymn/audio/cbf478b21066bc6f86edddcef6f60d56.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:46:14.000000Z",
+        "updated_at": "2026-12-24T02:46:14.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/cbf478b21066bc6f86edddcef6f60d56.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1233,
+        "song_id": 156,
+        "file": "uploads/hymn/audio/435a4a4c0411f07feb7ab9f168e72893.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:46:14.000000Z",
+        "updated_at": "2026-12-24T02:46:14.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/435a4a4c0411f07feb7ab9f168e72893.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1234,
+        "song_id": 156,
+        "file": "uploads/hymn/audio/3297f32de82f5e2175676e71b6b8afd9.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:46:14.000000Z",
+        "updated_at": "2026-12-24T02:46:14.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/3297f32de82f5e2175676e71b6b8afd9.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -17029,6 +18219,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1235,
+        "song_id": 159,
+        "file": "uploads/hymn/audio/daabee1a51ccc9de3f6d276d68e2d5ec.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:48:44.000000Z",
+        "updated_at": "2026-12-24T02:48:44.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/daabee1a51ccc9de3f6d276d68e2d5ec.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1236,
+        "song_id": 159,
+        "file": "uploads/hymn/audio/6e31ea9fb9c12b4cbf4c8af591ad8ded.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:48:44.000000Z",
+        "updated_at": "2026-12-24T02:48:44.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6e31ea9fb9c12b4cbf4c8af591ad8ded.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1237,
+        "song_id": 159,
+        "file": "uploads/hymn/audio/f4414bcda95b33e6ff45447c4e76f649.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:48:44.000000Z",
+        "updated_at": "2026-12-24T02:48:44.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f4414bcda95b33e6ff45447c4e76f649.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1238,
+        "song_id": 159,
+        "file": "uploads/hymn/audio/6d91106c68cfe630300bcd40d18b5449.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:48:44.000000Z",
+        "updated_at": "2026-12-24T02:48:44.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6d91106c68cfe630300bcd40d18b5449.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1239,
+        "song_id": 159,
+        "file": "uploads/hymn/audio/c3d140c0d744789dceb373cb0cd0af85.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:48:44.000000Z",
+        "updated_at": "2026-12-24T02:48:44.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c3d140c0d744789dceb373cb0cd0af85.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -17131,6 +18391,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1240,
+        "song_id": 160,
+        "file": "uploads/hymn/audio/bd3c4eddecae4edd4903aedfa46de7de.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:50:59.000000Z",
+        "updated_at": "2026-12-24T02:50:59.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/bd3c4eddecae4edd4903aedfa46de7de.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1241,
+        "song_id": 160,
+        "file": "uploads/hymn/audio/f402815b2e1f682cd912372c0482f61c.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:50:59.000000Z",
+        "updated_at": "2026-12-24T02:50:59.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f402815b2e1f682cd912372c0482f61c.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1242,
+        "song_id": 160,
+        "file": "uploads/hymn/audio/d6e1319c9148bd5a8fb5ebfc6adafd99.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:50:59.000000Z",
+        "updated_at": "2026-12-24T02:50:59.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/d6e1319c9148bd5a8fb5ebfc6adafd99.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1243,
+        "song_id": 160,
+        "file": "uploads/hymn/audio/2ece7407c719e55eb965ba1acf3faa9f.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:50:59.000000Z",
+        "updated_at": "2026-12-24T02:50:59.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/2ece7407c719e55eb965ba1acf3faa9f.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1244,
+        "song_id": 160,
+        "file": "uploads/hymn/audio/c4c3f5acb66e68f18574b3c2d3481dc7.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:50:59.000000Z",
+        "updated_at": "2026-12-24T02:50:59.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/c4c3f5acb66e68f18574b3c2d3481dc7.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
@@ -17237,6 +18567,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1245,
+        "song_id": 161,
+        "file": "uploads/hymn/audio/aaa8a112a3e1130577da111e2696aeaf.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:53:19.000000Z",
+        "updated_at": "2026-12-24T02:53:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/aaa8a112a3e1130577da111e2696aeaf.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1246,
+        "song_id": 161,
+        "file": "uploads/hymn/audio/521e8a09476d766c229e2ff209d0233a.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:53:19.000000Z",
+        "updated_at": "2026-12-24T02:53:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/521e8a09476d766c229e2ff209d0233a.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1247,
+        "song_id": 161,
+        "file": "uploads/hymn/audio/9f23434dbbccf58c515e4ed8f537125a.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:53:19.000000Z",
+        "updated_at": "2026-12-24T02:53:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/9f23434dbbccf58c515e4ed8f537125a.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1248,
+        "song_id": 161,
+        "file": "uploads/hymn/audio/f2fc20ec22dffac99a23ea44386b373c.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:53:19.000000Z",
+        "updated_at": "2026-12-24T02:53:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f2fc20ec22dffac99a23ea44386b373c.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1249,
+        "song_id": 161,
+        "file": "uploads/hymn/audio/2a5e1f72e225aad345b0bf97873b8b65.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:53:19.000000Z",
+        "updated_at": "2026-12-24T02:53:19.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/2a5e1f72e225aad345b0bf97873b8b65.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -17341,6 +18741,76 @@
           "name": "人聲",
           "slug": null
         }
+      },
+      {
+        "id": 1250,
+        "song_id": 162,
+        "file": "uploads/hymn/audio/fb4e830ed5f04645b38130e5a5661f04.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:54:52.000000Z",
+        "updated_at": "2026-12-24T02:54:52.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/fb4e830ed5f04645b38130e5a5661f04.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1251,
+        "song_id": 162,
+        "file": "uploads/hymn/audio/7bd14a4204c995313e34790c5edbcf8d.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:54:52.000000Z",
+        "updated_at": "2026-12-24T02:54:52.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/7bd14a4204c995313e34790c5edbcf8d.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1252,
+        "song_id": 162,
+        "file": "uploads/hymn/audio/f60dd3233b26bbe2e9204474e9be5404.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:54:52.000000Z",
+        "updated_at": "2026-12-24T02:54:52.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f60dd3233b26bbe2e9204474e9be5404.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1253,
+        "song_id": 162,
+        "file": "uploads/hymn/audio/ef96a8b88beff00ca5bbbc0ddcd4eba7.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:54:52.000000Z",
+        "updated_at": "2026-12-24T02:54:52.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/ef96a8b88beff00ca5bbbc0ddcd4eba7.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1254,
+        "song_id": 162,
+        "file": "uploads/hymn/audio/6492f56a3e9cb02fe43fb4b6093826df.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:54:52.000000Z",
+        "updated_at": "2026-12-24T02:54:52.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/6492f56a3e9cb02fe43fb4b6093826df.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
+          "slug": null
+        }
       }
     ]
   },
@@ -17443,6 +18913,76 @@
         "audio_category": {
           "id": 4,
           "name": "人聲",
+          "slug": null
+        }
+      },
+      {
+        "id": 1255,
+        "song_id": 163,
+        "file": "uploads/hymn/audio/f44b38983478b24b1bef40a197ed052f.mp3",
+        "audio_category_id": 6,
+        "created_at": "2026-12-24T02:56:20.000000Z",
+        "updated_at": "2026-12-24T02:56:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f44b38983478b24b1bef40a197ed052f.mp3",
+        "audio_category": {
+          "id": 6,
+          "name": "四部合唱",
+          "slug": null
+        }
+      },
+      {
+        "id": 1256,
+        "song_id": 163,
+        "file": "uploads/hymn/audio/ae75f8953d01c4db4976ad8f0c70cc05.mp3",
+        "audio_category_id": 7,
+        "created_at": "2026-12-24T02:56:20.000000Z",
+        "updated_at": "2026-12-24T02:56:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/ae75f8953d01c4db4976ad8f0c70cc05.mp3",
+        "audio_category": {
+          "id": 7,
+          "name": "四部合唱-1部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1257,
+        "song_id": 163,
+        "file": "uploads/hymn/audio/f3861b61d23df88113a4a44e1f0251e7.mp3",
+        "audio_category_id": 8,
+        "created_at": "2026-12-24T02:56:20.000000Z",
+        "updated_at": "2026-12-24T02:56:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/f3861b61d23df88113a4a44e1f0251e7.mp3",
+        "audio_category": {
+          "id": 8,
+          "name": "四部合唱-2部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1258,
+        "song_id": 163,
+        "file": "uploads/hymn/audio/4767220309ba408cc0f7e87670d761c3.mp3",
+        "audio_category_id": 9,
+        "created_at": "2026-12-24T02:56:20.000000Z",
+        "updated_at": "2026-12-24T02:56:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/4767220309ba408cc0f7e87670d761c3.mp3",
+        "audio_category": {
+          "id": 9,
+          "name": "四部合唱-3部",
+          "slug": null
+        }
+      },
+      {
+        "id": 1259,
+        "song_id": 163,
+        "file": "uploads/hymn/audio/0fc3584110648559bb9949e34f2ff8d4.mp3",
+        "audio_category_id": 10,
+        "created_at": "2026-12-24T02:56:20.000000Z",
+        "updated_at": "2026-12-24T02:56:20.000000Z",
+        "file_url": "https://sacredmusic.tjc.org.tw/storage/uploads/hymn/audio/0fc3584110648559bb9949e34f2ff8d4.mp3",
+        "audio_category": {
+          "id": 10,
+          "name": "四部合唱-4部",
           "slug": null
         }
       }
